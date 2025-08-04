@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ana Vera Peña
 
-💻 Data Scientist passionate about turning data into actionable insights through machine learning, big data, and cloud technologies. I thrive on solving real-world challenges using statistical models and scalable data pipelines. Curious, analytical, and always eager to grow.
+💻 Data Scientist with a strong foundation in mathematics and statistics, focused on transforming data into meaningful insights. Skilled in machine learning, big data, and cloud technologies to solve complex, real-world problems with scalable solutions.
 
 ---
 
